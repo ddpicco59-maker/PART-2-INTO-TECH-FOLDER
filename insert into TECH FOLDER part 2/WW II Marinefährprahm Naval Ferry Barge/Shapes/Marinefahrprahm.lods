@@ -1,0 +1,7 @@
+model = {
+	lods = {	
+		{"Marinefahrprahm.edm",50000.000000};
+	};
+
+	collision_shell = "Marinefahrprahmm_collision.edm";
+}

@@ -1,0 +1,13 @@
+--
+model = {
+	lods = {		
+		{"type viic_u-96_p.edm", 1000000.000000};
+	};
+
+              collision_shell = "u-96_collision.edm";
+
+
+}
+
+
+

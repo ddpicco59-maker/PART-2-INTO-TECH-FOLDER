@@ -1,0 +1,12 @@
+
+model = {
+	lods = {		
+		{"hms_hood.edm", 1000000.000000};
+	};
+
+        collision_shell = "hms_hood_Collision.edm";
+
+}
+
+
+

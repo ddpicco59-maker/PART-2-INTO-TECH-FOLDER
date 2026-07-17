@@ -1,0 +1,13 @@
+--
+model = {
+	lods = {		
+		{"black_osprey_s.edm", 1000000.000000};
+	};
+
+              collision_shell = "osprey-collision.edm";
+
+
+}
+
+
+

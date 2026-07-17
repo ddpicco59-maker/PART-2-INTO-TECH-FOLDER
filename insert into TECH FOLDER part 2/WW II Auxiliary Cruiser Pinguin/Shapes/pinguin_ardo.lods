@@ -1,0 +1,6 @@
+model = {
+	lods = {	
+		{"pinguin_ardo.edm",50000.000000};
+	};
+	collision_shell = "pinguin_Collision.edm";
+}
